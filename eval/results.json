@@ -1,0 +1,189 @@
+{
+  "validator": {
+    "valid_missions": 1000,
+    "valid_rejected": 0,
+    "broken_missions": 750,
+    "broken_rejected": 750,
+    "rows": [
+      {
+        "mutation": "place that does not exist",
+        "rule": "schema",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "person who does not exist",
+        "rule": "schema",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "extra field",
+        "rule": "schema",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "missing field",
+        "rule": "schema",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "wrong type",
+        "rule": "schema",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "unknown objective type",
+        "rule": "schema",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "delivery with no pickup",
+        "rule": "S1",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "pickup never delivered",
+        "rule": "S1",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "evade with no police",
+        "rule": "S2",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "limit below starting stars",
+        "rule": "S3",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "starts where it already is",
+        "rule": "S4",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "same objective twice",
+        "rule": "S5",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "not enough time",
+        "rule": "S7",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "reward out of range",
+        "rule": "S8",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      },
+      {
+        "mutation": "id already used",
+        "rule": "S9",
+        "cases": 50,
+        "rejected": 50,
+        "by_expected_rule": 50
+      }
+    ]
+  },
+  "memory": {
+    "cases": 600,
+    "weights": {
+      "W_SIM": 1,
+      "W_RECENCY": 0.5,
+      "W_IMPORTANCE": 0.4,
+      "HALF_LIFE_S": 600
+    },
+    "recall": {
+      "ours": {
+        "at1": 61.3,
+        "at3": 81.2
+      },
+      "similarity_only": {
+        "at1": 69.5,
+        "at3": 81.5
+      },
+      "newest_only": {
+        "at1": 5.7,
+        "at3": 15
+      }
+    }
+  },
+  "wanted": [
+    {
+      "scenario": "Spray paint where nobody can see",
+      "peak_stars": 0,
+      "units_at_peak": "none",
+      "seconds_to_clear": null,
+      "busted": false
+    },
+    {
+      "scenario": "Shove Rosa at her cart, seen only by her",
+      "peak_stars": 0,
+      "units_at_peak": "none",
+      "seconds_to_clear": null,
+      "busted": false
+    },
+    {
+      "scenario": "Steal a car in front of Officer Malik, then hide",
+      "peak_stars": 1,
+      "units_at_peak": "1 patrol",
+      "seconds_to_clear": 10,
+      "busted": false
+    },
+    {
+      "scenario": "Steal a car and ram a police car, then hide",
+      "peak_stars": 2,
+      "units_at_peak": "2 patrol",
+      "seconds_to_clear": 17,
+      "busted": false
+    },
+    {
+      "scenario": "Ram police, knock someone down, run from an arrest, then hide",
+      "peak_stars": 3,
+      "units_at_peak": "3 patrol, 1 roadblock",
+      "seconds_to_clear": 25,
+      "busted": false
+    },
+    {
+      "scenario": "Everything in front of the police, then hide",
+      "peak_stars": 5,
+      "units_at_peak": "4 patrol, 2 roadblock, 1 helicopter, 2 swat",
+      "seconds_to_clear": 47,
+      "busted": false
+    },
+    {
+      "scenario": "Steal a car in front of Malik and stand still",
+      "peak_stars": 1,
+      "units_at_peak": "1 patrol",
+      "seconds_to_clear": 5,
+      "busted": true
+    }
+  ]
+}
