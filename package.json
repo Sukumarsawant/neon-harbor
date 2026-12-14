@@ -1,0 +1,35 @@
+{
+  "name": "neon-harbor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A top-down browser city with AI NPCs that remember you, a wanted level that rises from what you do, and validated AI-generated missions.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start -p ${PORT:-3000}",
+    "test": "vitest run",
+    "eval": "tsx scripts/eval-all.ts",
+    "typecheck": "tsc --noEmit",
+    "eval:llm": "tsx scripts/eval-llm.ts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
