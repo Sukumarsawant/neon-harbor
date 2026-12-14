@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Neon Harbor logo">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e1043"/><stop offset="1" stop-color="#5b1a6e"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde047"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+<clipPath id="c"><rect width="256" height="256" rx="48"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect width="256" height="256" fill="url(#sk)"/>
+<circle cx="128" cy="124" r="56" fill="url(#sun)"/>
+<path d="M60 112h136M60 126h136M60 140h136" stroke="#5b1a6e" stroke-width="4"/>
+<path d="M0 168V132h26v-22h30v34h22v-50h34v50h24v-30h30v40h22v-18h22v52z" fill="#0f0a24"/>
+<g fill="#22d3ee"><rect x="36" y="124" width="6" height="6"/><rect x="92" y="108" width="6" height="6"/><rect x="92" y="124" width="6" height="6"/><rect x="170" y="134" width="6" height="6"/><rect x="214" y="140" width="6" height="6"/></g>
+<rect y="168" width="256" height="88" fill="#0b1030"/>
+<g stroke-width="5" stroke-linecap="round"><path d="M70 184h116" stroke="#ec4899"/><path d="M92 202h72" stroke="#22d3ee"/><path d="M110 220h36" stroke="#ec4899"/></g>
+</g></svg>

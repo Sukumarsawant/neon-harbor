@@ -1,4 +1,10 @@
-# Neon Harbor: Wanted
+<p align="center"><img src="docs/logo.svg" width="128" alt="Neon Harbor logo"></p>
+
+<h1 align="center">Neon Harbor</h1>
+
+<p align="center"><em>A city that remembers you, and police who answer in proportion.</em></p>
+
+<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a></p>
 
 A top-down browser city where the people remember you and the police answer in proportion to what you did.
 
